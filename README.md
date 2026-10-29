@@ -16,9 +16,9 @@ inventario y nómina.
 
 ### [Sistema de trazabilidad documental y CFDI](https://carlosmhernandezv.com/caso-cfdi.html)
 
-México, grupo de 17 empresas. Reemplacé un Excel con cerca de 7.000 líneas de VBA por un sistema web. Antes de
-migrar, crucé el histórico contra los comprobantes fiscales reales y detecté 12.436 registros fabricados.
-9.535 CFDI migrados y validados.
+México, grupo de 17 empresas. Un sistema web que reemplaza un Excel con cerca de 7.000 líneas de VBA, con
+trazabilidad de cada factura hasta su cotización de origen. Diseñé la versión 2 en Figma; está en aprobación con
+el cliente.
 
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Next.js` `Docker`
 
@@ -41,7 +41,7 @@ Demo pública. Recargos nocturno y dominical por intervalos horarios, festivos y
 
 - **Reglas antes que código.** Escribo las reglas de negocio y las restricciones legales en lenguaje del negocio,
   y solo después se construye.
-- **Desconfío de los datos de origen.** Los valido contra una fuente externa antes de migrarlos.
+- **La fuente oficial manda.** Valido los datos de origen contra los comprobantes fiscales antes de migrarlos.
 - **Documento el porqué.** Especificaciones por módulo y bitácora de decisiones.
 - **IA dirigida, no delegada.** Uso Claude Code y asigno el modelo según el riesgo de la tarea; las decisiones las
   reviso y apruebo yo.
