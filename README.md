@@ -16,11 +16,12 @@ inventario y nómina.
 
 ### [Sistema de trazabilidad documental y CFDI](https://carlosmhernandezv.com/caso-cfdi.html)
 
-México, grupo de 17 empresas. Un sistema web que reemplaza un Excel con cerca de 7.000 líneas de VBA, con
-trazabilidad de cada factura hasta su cotización de origen. Diseñé la versión 2 en Figma; está en aprobación con
-el cliente.
+México, grupo de 17 empresas. **En producción desde noviembre de 2026.** Un sistema web que reemplaza un Excel
+con cerca de 7.000 líneas de VBA, con trazabilidad de cada factura hasta su cotización de origen. Una
+especificación por módulo, con reglas numeradas y criterios de aceptación ligados a pruebas; despliegue
+automático y versiones etiquetadas.
 
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Next.js` `Docker`
+`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Next.js` `Docker` `pytest` `GitHub Actions`
 
 ### [MiComercializadora](https://carlosmhernandezv.com/caso-micomercializadora.html)
 
@@ -48,9 +49,10 @@ Demo pública. Recargos nocturno y dominical por intervalos horarios, festivos y
 
 ## Herramientas
 
-- **Análisis:** levantamiento de requisitos · modelado de procesos · especificaciones funcionales · Figma
-- **Datos:** PostgreSQL · SQL · modelado relacional · auditoría y conciliación de datos
+- **Análisis:** levantamiento de requisitos · historias de usuario · reglas de negocio · criterios de aceptación ·
+  especificaciones funcionales · Figma
+- **Datos:** PostgreSQL · SQL · modelado relacional · migración y conciliación de datos
 - **Desarrollo:** Python · FastAPI · TypeScript · Next.js · React · Prisma · Tailwind
-- **Calidad:** Vitest · Playwright · axe · Docker · Git
+- **Calidad y entrega:** pytest · Vitest · Playwright · axe · GitHub Actions (CI/CD) · Docker · Git
 
 En formación: Análisis y Desarrollo de Software (SENA) · certificaciones de analítica de datos de IBM SkillsBuild.
