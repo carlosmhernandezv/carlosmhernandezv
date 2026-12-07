@@ -16,10 +16,11 @@ inventario y nómina.
 
 ### [Sistema de trazabilidad documental y CFDI](https://carlosmhernandezv.com/caso-cfdi.html)
 
-México, grupo de 17 empresas. **En producción desde noviembre de 2026.** Un sistema web que reemplaza un Excel
-con cerca de 7.000 líneas de VBA, con trazabilidad de cada factura hasta su cotización de origen. Una
-especificación por módulo, con reglas numeradas y criterios de aceptación ligados a pruebas; despliegue
-automático y versiones etiquetadas.
+México, grupo de 17 empresas. **En producción desde noviembre de 2026, con 20 versiones publicadas.** Un sistema
+web que reemplaza un Excel con cerca de 7.000 líneas de VBA, con trazabilidad de cada factura hasta su cotización
+de origen, consulta diaria del estatus de cada factura en el SAT y conector de Descarga Masiva. Una
+especificación por módulo (30), con reglas numeradas y criterios de aceptación ligados a pruebas; despliegue
+automático que no publica si falla una prueba.
 
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Next.js` `Docker` `pytest` `GitHub Actions`
 
@@ -27,16 +28,26 @@ automático y versiones etiquetadas.
 
 La plataforma B2B de mi comercializadora de empaques: tienda, pedidos con crédito, inventario con kardex, rutas
 con app del conductor que funciona sin señal, caja del punto físico y facturación DIAN. Las reglas del negocio las
-decidí como dueño. 8 módulos y 471 pruebas automáticas, en preparación para piloto.
+decidí como dueño. 8 módulos y 471 pruebas automáticas, en preparación para piloto. Una sola base de código con
+dos ediciones.
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Supabase` `Tailwind` `Vitest` `Playwright` `Docker`
 
-### [Calculadora de nómina — Colombia 2026](https://carlosmhernandezv.com/nomina.html)
+### [Calculadora de nómina — Colombia](https://carlosmhernandezv.com/nomina.html#ejemplo)
 
-Demo pública. Recargos nocturno y dominical por intervalos horarios, festivos y desprendible en PDF.
+Demo pública. Cada hora se liquida con la regla vigente el día trabajado (Leyes 2101 de 2021 y 2466 de 2025), con
+su norma a la vista, festivos calculados y desprendible en PDF. Motor de cálculo con pruebas automáticas.
 [Ver el código](https://github.com/carlosmhernandezv/MiPaginaWeb).
 
-`JavaScript` `HTML` `CSS`
+`JavaScript` `HTML` `CSS` `Node test runner` `GitHub Actions`
+
+### Cocina a la Colombiana · en desarrollo
+
+Proyecto personal: plataforma para operar un restaurante desde un equipo en el propio local, que sigue vendiendo
+sin internet. Caja, comandas de cocina en tiempo real, inventario por recetas, pre-nómina, domicilios y
+cumplimiento legal. Falta la imagen de marca, las pruebas automáticas y la puesta en operación.
+
+`TypeScript` `Node.js` `Fastify` `Socket.IO` `PostgreSQL` `Prisma` `React` `Vite`
 
 ## Cómo trabajo
 
