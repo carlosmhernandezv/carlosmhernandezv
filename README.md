@@ -49,6 +49,23 @@ cumplimiento legal. Falta la imagen de marca, las pruebas automáticas y la pues
 
 `TypeScript` `Node.js` `Fastify` `Socket.IO` `PostgreSQL` `Prisma` `React` `Vite`
 
+## Para tu negocio
+
+Además de buscar un rol, trabajo por proyecto con empresas. Estos son los problemas que sé resolver, cada uno con
+un caso que lo demuestra:
+
+- **Tu operación vive en un Excel.** Lo convierto en un sistema con reglas claras y sin perder el histórico.
+  [Ver el caso](https://carlosmhernandezv.com/caso-cfdi.html)
+- **Necesitas factura electrónica.** CFDI en México o DIAN en Colombia, dentro de tu proceso y no como un trámite
+  aparte. [Ver cómo quedó](https://carlosmhernandezv.com/caso-cfdi.html#que-construi)
+- **Vendes y cobras por WhatsApp.** Pedidos, inventario, entregas y caja en una sola plataforma.
+  [Ver el caso](https://carlosmhernandezv.com/caso-micomercializadora.html)
+- **No sabes por dónde empezar.** Levanto tu proceso y te entrego las reglas y un prototipo antes de construir
+  nada. [Ver un entregable](https://carlosmhernandezv.com/caso-cfdi.html#entregables)
+
+Cómo trabajamos: conversación, reglas y prototipo, entregas por versiones y puesta en marcha.
+[Más detalle y contacto](https://carlosmhernandezv.com/#servicios).
+
 ## Cómo trabajo
 
 - **Reglas antes que código.** Escribo las reglas de negocio y las restricciones legales en lenguaje del negocio,
