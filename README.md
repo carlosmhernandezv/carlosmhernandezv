@@ -3,9 +3,8 @@
 **Analista funcional técnico** · Bogotá, Colombia · Busco rol de tiempo completo, remoto o híbrido · Inglés B1
 
 Convierto reglas de negocio complejas en sistemas que funcionan. Levanto requerimientos, modelo procesos y
-datos, y construyo la solución en dominios donde un error es un problema legal o fiscal: facturación electrónica
-CFDI 4.0 (México) y DIAN (Colombia), migración de sistemas legados en Excel y VBA, trazabilidad documental,
-inventario y nómina.
+datos, y construyo la solución: gestión documental y trazabilidad de compras y ventas, integración con factura
+electrónica (CFDI en México, DIAN en Colombia), inventario y nómina.
 
 🌐 [carlosmhernandezv.com](https://carlosmhernandezv.com) · 💼 [LinkedIn](https://www.linkedin.com/in/carlosmanuelhernandezvivas/) · ✉️ carlosmanuelhernandezvivas@gmail.com
 
@@ -14,13 +13,14 @@ inventario y nómina.
 > El código de mis proyectos para clientes y de mis proyectos propios es privado. Cada caso documenta el problema,
 > las decisiones que tomé y los resultados, con capturas de entornos de prueba.
 
-### [Sistema de trazabilidad documental y CFDI](https://carlosmhernandezv.com/caso-cfdi.html)
+### [Sistema de gestión documental y trazabilidad](https://carlosmhernandezv.com/caso-cfdi.html)
 
-México, grupo empresarial del sector construcción. **En producción desde noviembre de 2026.** Un sistema
-web que reemplaza un Excel con cerca de 7.000 líneas de VBA, con trazabilidad de cada factura hasta su cotización
-de origen, consulta diaria del estatus de cada factura en el SAT y conector de Descarga Masiva. Una
-especificación por módulo (32), con reglas numeradas y criterios de aceptación ligados a pruebas; despliegue
-automático que no publica si falla una prueba.
+México, grupo empresarial del sector construcción. **En producción desde noviembre de 2026.** Concentra la
+documentación comercial del grupo y reconstruye la cadena de cada operación a partir de su factura electrónica
+(CFDI): cotización, orden de compra, remisión y pago, para auditarla y consultarla en una búsqueda. Es la
+transformación a web de la solución en Excel y VBA (cerca de 7.000 líneas) que construí antes para el mismo
+grupo. Una especificación por módulo (32), con reglas numeradas y criterios de aceptación ligados a pruebas;
+pruebas de aceptación con el usuario antes de aprobarlo.
 
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Next.js` `Docker` `pytest` `GitHub Actions`
 
@@ -56,8 +56,8 @@ un caso que lo demuestra:
 
 - **Tu operación vive en un Excel.** Lo convierto en un sistema con reglas claras y sin perder el histórico.
   [Ver el caso](https://carlosmhernandezv.com/caso-cfdi.html)
-- **Necesitas factura electrónica.** CFDI en México o DIAN en Colombia, dentro de tu proceso y no como un trámite
-  aparte. [Ver cómo quedó](https://carlosmhernandezv.com/caso-cfdi.html#que-construi)
+- **Tu factura electrónica dentro del proceso.** Que la factura (CFDI o DIAN) alimente tus compras, ventas e
+  inventario, en vez de volver a teclearla. [Ver cómo quedó](https://carlosmhernandezv.com/caso-cfdi.html#que-construi)
 - **Vendes y cobras por WhatsApp.** Pedidos, inventario, entregas y caja en una sola plataforma.
   [Ver el caso](https://carlosmhernandezv.com/caso-micomercializadora.html)
 - **No sabes por dónde empezar.** Levanto tu proceso y te entrego las reglas y un prototipo antes de construir
