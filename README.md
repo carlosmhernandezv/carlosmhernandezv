@@ -19,7 +19,7 @@ inventario y nómina.
 México, grupo empresarial del sector construcción. **En producción desde noviembre de 2026.** Un sistema
 web que reemplaza un Excel con cerca de 7.000 líneas de VBA, con trazabilidad de cada factura hasta su cotización
 de origen, consulta diaria del estatus de cada factura en el SAT y conector de Descarga Masiva. Una
-especificación por módulo (30), con reglas numeradas y criterios de aceptación ligados a pruebas; despliegue
+especificación por módulo (32), con reglas numeradas y criterios de aceptación ligados a pruebas; despliegue
 automático que no publica si falla una prueba.
 
 `Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Next.js` `Docker` `pytest` `GitHub Actions`
