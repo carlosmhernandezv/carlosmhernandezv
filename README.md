@@ -11,12 +11,12 @@ inventario y nómina.
 
 ## Casos
 
-> El código de mis proyectos para clientes y de mi propia empresa es privado. Cada caso documenta el problema,
+> El código de mis proyectos para clientes y de mis proyectos propios es privado. Cada caso documenta el problema,
 > las decisiones que tomé y los resultados, con capturas de entornos de prueba.
 
 ### [Sistema de trazabilidad documental y CFDI](https://carlosmhernandezv.com/caso-cfdi.html)
 
-México, grupo de 17 empresas. **En producción desde noviembre de 2026, con 20 versiones publicadas.** Un sistema
+México, grupo empresarial del sector construcción. **En producción desde noviembre de 2026.** Un sistema
 web que reemplaza un Excel con cerca de 7.000 líneas de VBA, con trazabilidad de cada factura hasta su cotización
 de origen, consulta diaria del estatus de cada factura en el SAT y conector de Descarga Masiva. Una
 especificación por módulo (30), con reglas numeradas y criterios de aceptación ligados a pruebas; despliegue
@@ -26,10 +26,10 @@ automático que no publica si falla una prueba.
 
 ### [MiComercializadora](https://carlosmhernandezv.com/caso-micomercializadora.html)
 
-La plataforma B2B de mi comercializadora de empaques: tienda, pedidos con crédito, inventario con kardex, rutas
-con app del conductor que funciona sin señal, caja del punto físico y facturación DIAN. Las reglas del negocio las
-decidí como dueño. 8 módulos y 471 pruebas automáticas, en preparación para piloto. Una sola base de código con
-dos ediciones.
+Proyecto propio en desarrollo: la plataforma B2B de una comercializadora de empaques, con tienda, pedidos con
+crédito, inventario con kardex, rutas con app del conductor que funciona sin señal, caja del punto físico y
+facturación DIAN. Las reglas del negocio las decidí yo, antes del código. 8 módulos y 471 pruebas automáticas, en
+preparación para piloto. Una sola base de código con dos ediciones.
 
 `Next.js` `TypeScript` `PostgreSQL` `Prisma` `Supabase` `Tailwind` `Vitest` `Playwright` `Docker`
 
