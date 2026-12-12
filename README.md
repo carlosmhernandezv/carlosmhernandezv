@@ -16,7 +16,7 @@ electrónica (CFDI en México, DIAN en Colombia), inventario y nómina.
 ### [Sistema de gestión documental y trazabilidad](https://carlosmhernandezv.com/caso-cfdi.html)
 
 México, grupo empresarial del sector construcción. **En producción desde noviembre de 2026.** Concentra la
-documentación comercial del grupo y reconstruye la cadena de cada operación a partir de su factura electrónica
+documentación comercial del grupo y enlaza la cadena de cada operación a partir de su factura electrónica
 (CFDI): cotización, orden de compra, remisión y pago, para auditarla y consultarla en una búsqueda. Es la
 transformación a web de la solución en Excel y VBA (cerca de 7.000 líneas) que construí antes para el mismo
 grupo. Una especificación por módulo (32), con reglas numeradas y criterios de aceptación ligados a pruebas;
